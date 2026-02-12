@@ -1,0 +1,23 @@
+2026-02-12 18:32:51,839 - INFO - Listing running containers
+2026-02-12 18:32:52,022 - ERROR - Command failed: docker ps
+2026-02-12 18:32:52,022 - ERROR - failed to connect to the docker API at unix:///Users/kanha/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /Users/kanha/.docker/run/docker.sock: connect: no such file or directory
+2026-02-12 18:32:52,022 - INFO - Restarting container: nginx
+2026-02-12 18:32:52,141 - ERROR - Command failed: docker restart nginx
+2026-02-12 18:32:52,142 - ERROR - failed to connect to the docker API at unix:///Users/kanha/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /Users/kanha/.docker/run/docker.sock: connect: no such file or directory
+2026-02-12 18:40:38,036 - INFO - Listing running containers
+2026-02-12 18:40:38,067 - INFO - Restarting container: nginx
+2026-02-12 18:40:38,083 - ERROR - Command failed: docker restart nginx
+2026-02-12 18:40:38,084 - ERROR - Error response from daemon: No such container: nginx
+2026-02-12 18:41:07,413 - INFO - Listing running containers
+2026-02-12 18:41:07,435 - INFO - Restarting container: nginx
+2026-02-12 18:41:07,454 - ERROR - Command failed: docker restart nginx
+2026-02-12 18:41:07,454 - ERROR - Error response from daemon: No such container: nginx
+2026-02-12 18:45:56,059 - INFO - Listing running containers
+2026-02-12 18:45:56,089 - INFO - Restarting container: nginx
+2026-02-12 18:45:56,377 - INFO - Container restarted: nginx
+2026-02-12 18:49:06,982 - INFO - Listing running containers
+2026-02-12 18:49:07,017 - INFO - Restarting container: nginx
+2026-02-12 18:49:07,319 - INFO - Container restarted: nginx
+2026-02-12 18:49:28,493 - INFO - Listing running containers
+2026-02-12 18:49:28,515 - INFO - Restarting container: nginx
+2026-02-12 18:49:28,621 - INFO - Container restarted: nginx
