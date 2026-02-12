@@ -1,0 +1,8 @@
+2026-02-12 21:00:00,079 - INFO - Checking pods in namespace: default
+2026-02-12 21:00:00,236 - ERROR - Command failed: kubectl get pods -n default --no-headers
+2026-02-12 21:00:00,236 - ERROR - E0212 21:00:00.231925   16028 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:49901/api?timeout=32s\": dial tcp 127.0.0.1:49901: connect: connection refused"
+E0212 21:00:00.232589   16028 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:49901/api?timeout=32s\": dial tcp 127.0.0.1:49901: connect: connection refused"
+E0212 21:00:00.233117   16028 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:49901/api?timeout=32s\": dial tcp 127.0.0.1:49901: connect: connection refused"
+E0212 21:00:00.233819   16028 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:49901/api?timeout=32s\": dial tcp 127.0.0.1:49901: connect: connection refused"
+E0212 21:00:00.234282   16028 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:49901/api?timeout=32s\": dial tcp 127.0.0.1:49901: connect: connection refused"
+The connection to the server 127.0.0.1:49901 was refused - did you specify the right host or port?

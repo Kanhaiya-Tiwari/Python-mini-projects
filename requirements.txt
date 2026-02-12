@@ -1,0 +1,2 @@
+# This script only uses Python standard library (subprocess, logging)
+# and the kubectl CLI, so no extra Python packages are required.
